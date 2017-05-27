@@ -1,6 +1,6 @@
 # Syntax
 
-All variables are immutable and trying to mutate a variable will result in an `node` error of `Identifier 'variable' has already been declared`
+All variables are immutable and trying to mutate a variable will result in a `node` error of `Identifier 'variable' has already been declared`
 
 ## Basic variable declarations
 
@@ -186,3 +186,26 @@ do
 ```
 
 In the above code block, the value returned by `computeFact` is bound to `result` and can now be used.
+
+An IO can be reused if the block is assigned to a variable and has a `return` statement.
+
+IO blocks without a `return` statement are executed automatically and do not require to be assigned to a variable.
+
+```
+do
+  input <- getLine 'Enter a value'
+  putLine input
+```
+
+```
+example = do
+            input <- getLine 'Enter a value'
+            return input
+```
+The difference between the above two blocks is that the 1st block will execute automatically whereas the second one needs to be bound to a variable as follows:
+
+```
+do
+  value <- example
+  putLine value
+```
