@@ -55,7 +55,7 @@ You can have multiple variables declared in a `let` expression
 
 ## Function declarations
 
-Pattern matching for numbers and strings is supported.
+Pattern matching for numbers, strings, and empty arrays is supported.
 
 ```
 fib 0 = 0
@@ -67,6 +67,11 @@ fib n = fib (n - 2) + fib (n - 1)
 odd 0 = 'even'
 odd 1 = 'odd'
 odd n = odd (n % 2)
+```
+
+```
+len [] = 0
+len arr = 1 + len (arr.slice 1)
 ```
 
 `sum a b = a + b`
