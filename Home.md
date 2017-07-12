@@ -25,7 +25,7 @@ Precedence goes according to operator precedence and if a different precedence i
 
 ## if-then-else
 
-The `if-then-else` construct can be written in a single line or in multiple lines(requires indents) on the new lines. The types of both the `then` and `else` expression should match.
+The `if-then-else` construct can be written in a single line or in multiple lines (requires indents) on the new lines. The types of both the `then` and `else` expression should match.
 
 `c = if 10 > 3 then true else false`
 
@@ -47,15 +47,27 @@ You can have multiple variables declared in a `let` expression
 
 ## lambda
 
+Lambdas are written as such:
+
 `\arg1 arg2 -> arg1 + arg2`
+
+Since lambdas are expressions, they can also be bound to identifiers:
+
+`sum = \a b -> a + b`
 
 ## lambda call
 
-`(\arg1 arg2 -> arg1 + arg2) 1 2`
+Lambdas can be called immediately by wrapping the expression in parentheses and supplying the arguments afterwards. The arguments must be space separated.
+
+```
+(\arg1 arg2 -> arg1 + arg2) 1 2
+```
+
+
 
 ## Function declarations
 
-Pattern matching for numbers, strings, and empty arrays is supported.
+Pattern matching for numbers, strings, and *empty* arrays is supported.
 
 ```
 fib 0 = 0
