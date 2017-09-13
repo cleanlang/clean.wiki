@@ -43,7 +43,7 @@ The `let-in` construct can be used to declare variables in the local scope and u
 
 You can have multiple variables declared in a `let` expression
 
-`f = let x = 40 y = 67 z = 78 in ((7 * x) / z) / y)`
+`f = let x = 40 y = 67 z = 78 in ((7 * x) / z / y)`
 
 ## lambda
 
